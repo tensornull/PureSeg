@@ -290,7 +290,7 @@ param_scheduler = [
 ]
 
 # training schedule for 160k
-train_cfg = dict(·
+train_cfg = dict(
     type="EpochBasedTrainLoop", max_epochs=max_epochs, val_interval=val_interval
 )
 val_cfg = dict(type="ValLoop")
